@@ -25,8 +25,8 @@ Fluxo Principal
 Fluxo Alternativo (1):.
 1.2.1.1	Protótipos do CSU-01 Demitir Funcionário.
 
-![Selecionar demisão](https://uploaddeimagens.com.br/imagens/demitir-jpg)
-![Protótipo Demitir ](https://uploaddeimagens.com.br/imagens/untitled_diagram-jpg--4)
+[https://uploaddeimagens.com.br/imagens/demitir-jpg](Selecionar Demisão)
+[https://uploaddeimagens.com.br/imagens/untitled_diagram-jpg--5](Demitir)
  
  
 Figura 02 - Protótipo Demitir Funcionário
